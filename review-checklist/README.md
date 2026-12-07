@@ -1,7 +1,6 @@
 # A model that fails the review
 
-This small marketplace breaks the 14-point review checklist on purpose: twelve findings in
-five elements. A frontend reads a database, a service uses another domain's database, two
+This small marketplace breaks the 14-point review checklist on purpose. A frontend reads a database, a service uses another domain's database, two
 services call each other, owners and monitoring are missing and the bank calls back over
 plain HTTP.
 

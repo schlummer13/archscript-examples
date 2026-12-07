@@ -8,7 +8,7 @@ Article: [Architecture Case: Where Does Consistency Live in an Event-Driven Orde
 
 ### Order flow with a transactional outbox
 
-The order and its event are written in one transaction, a relay publishes the event, consumers handle duplicates. Every critical element has an owner, everything in production is monitored: zero findings.
+The order and its event are written in one transaction, a relay publishes the event, consumers handle duplicates. Every critical element has an owner and everything in production is monitored.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="order-flow.archs-dark.svg">

@@ -8,7 +8,7 @@ Article: [Architecture Case: Multi-Tenant SaaS](https://archscript.dev/blog/arch
 
 ### Option 1: one shared database, a tenant_id everywhere
 
-Cheapest and simplest to run, easy cross-tenant analytics. The review reports two findings, and every tenant is one missing `WHERE tenant_id` away from a data leak.
+Cheapest and simplest to run, easy cross-tenant analytics. But every tenant is one missing `WHERE tenant_id` away from a data leak.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="1-shared-database.archs-dark.svg">
