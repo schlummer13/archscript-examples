@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="as-diagram as-theme-light" viewBox="0 0 168 518" width="168" height="518" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif"><style>
+.as-diagram{background:#ffffff}
+.as-shape{stroke-width:1.2}
+.as-dashed{stroke-dasharray:5 3}
+.as-line,.as-icon{fill:none;stroke-width:1.2}
+.as-halo{fill:none;stroke-width:6;opacity:.12}
+.as-name{fill:#111111;font-size:13px;font-weight:600}
+.as-meta,.as-desc{fill:#6b7280;font-size:11px}
+.as-meta{font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;}
+.as-tags{fill:#2563eb;font-size:11px;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-container-frame{stroke-width:1;stroke-dasharray:6 4}
+.as-container-title{fill:#6b7280;font-size:11px;font-weight:700;letter-spacing:.12em;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-edge path{fill:none;stroke-width:1.4}
+.as-edge-label rect{fill:#ffffff;}
+.as-edge-label text{fill:#111111;font-size:11px;}
+.as-title{fill:#111111;font-size:20px;font-weight:700}
+.as-kind-server .as-container-frame{stroke-dasharray:none;stroke-width:1.5}
+.as-kind-container .as-container-frame{stroke-dasharray:none;stroke-width:1.2}
+.as-kind-cluster .as-container-frame{stroke-dasharray:2 4;stroke-width:1.6}
+.as-container-subtitle{fill:#6b7280;font-size:10px;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-container-empty{fill:#6b7280;font-size:11px;opacity:.7}
+.as-container-icon{fill:none;stroke-width:1.3}
+.as-status-planned .as-shape{stroke-dasharray:6 4}
+.as-status-deprecated{opacity:.6}
+.as-status-retired{opacity:.4}
+.as-status-retired .as-name{text-decoration:line-through}
+.as-mark text{font-size:9px;font-weight:700;letter-spacing:.04em;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;text-transform:uppercase}
+.as-mark rect{stroke-width:1}
+.as-change-ring{fill:none;stroke-width:2.2}
+.as-change-removed{opacity:.55}
+.as-change-removed .as-shape{stroke-dasharray:4 3}
+.as-edge.as-change-removed path{stroke-dasharray:5 4}
+.as-edge.as-status-deprecated path,.as-edge.as-status-retired path,.as-edge.as-status-planned path{stroke-dasharray:6 4}
+.as-edge.as-virtual path{stroke-dasharray:3 4}
+.as-dim{opacity:.22}
+.as-in-flow .as-shape{stroke-width:2}
+.as-edge.as-in-flow path:not(.as-hit){stroke-width:2.4}
+.as-step circle{stroke-width:1.5}
+.as-step text{font-size:10px;font-weight:700;fill:#ffffff}
+.as-imported .as-shape{stroke-dasharray:1 3}
+
+</style><defs><marker id="as-arrow-3f3f46" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3f3f46"/></marker><marker id="as-arrow-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="as-arrow-22c55e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker><marker id="as-arrow-f59e0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker><marker id="as-arrow-ef4444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef4444"/></marker></defs><rect width="168" height="518" fill="#ffffff"/><g transform="translate(0,0)"><g class="as-containers"></g><g class="as-edges"><g class="as-edge"><path d="M84,80 L84,224" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g><g class="as-edge"><path d="M84,280 L84,424" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g></g><g class="as-container-titles"></g><g class="as-nodes"><g class="as-node as-component" transform="translate(24,24)"><title>Web Shop — frontend
+code: code-drift/apps/web/**
+owner: Web Team</title><rect class="as-shape" style="fill:#ffffff;stroke:#111111" width="120" height="56" rx="3"/><text class="as-name" x="60" y="25" text-anchor="middle">Web Shop</text><text class="as-meta" x="60" y="40" text-anchor="middle">frontend</text></g><g class="as-node as-component" transform="translate(24,224)"><title>Order API — service
+code: code-drift/services/orders/**
+owner: Team Orders</title><rect class="as-shape" style="fill:#ffffff;stroke:#111111" width="120" height="56" rx="3"/><text class="as-name" x="60" y="25" text-anchor="middle">Order API</text><text class="as-meta" x="60" y="40" text-anchor="middle">service</text></g><g class="as-node as-database" transform="translate(24,424)"><title>Orders DB — database
+code: code-drift/services/db/**
+owner: Team Orders</title><path class="as-shape" style="fill:#ffffff;stroke:#111111" d="M0,8 a60,8 0 0,1 120,0 v54 a60,8 0 0,1 -120,0 z"/><path class="as-line" style="stroke:#111111" d="M0,8 a60,8 0 0,0 120,0"/><text class="as-name" x="60" y="33" text-anchor="middle">Orders DB</text><text class="as-meta" x="60" y="48" text-anchor="middle">database</text></g></g><g class="as-edge-labels"><g class="as-edge-label"><rect x="33" y="144" width="47" height="16" rx="3"/><text x="56.5" y="156" text-anchor="middle">HTTPS</text></g><g class="as-edge-label"><rect x="47" y="344" width="33" height="16" rx="3"/><text x="63.5" y="356" text-anchor="middle">SQL</text></g></g><g class="as-overlay"></g></g></svg>

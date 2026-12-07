@@ -1,0 +1,33 @@
+project Marketplace
+
+element frontend "Seller Portal" as portal {
+  tech "Vue"
+  tags [production]
+}
+
+domain Listings {
+  element service "Listings API" as listings {
+    tech "Python"
+    tags [critical, production]
+  }
+  element database "Listings DB" as listings_db {
+    tech "PostgreSQL"
+    tags [production]
+  }
+}
+
+domain Finance {
+  element service "Payouts API" as payouts {
+    owner "Finance Team"
+    tags [critical, production]
+  }
+}
+
+element external_api "Bank" as bank
+
+relation portal -> listings : REST
+relation portal -> listings_db : SQL
+relation payouts -> listings_db : SQL
+relation payouts -> listings : REST
+relation listings -> payouts : REST
+relation bank -> payouts : callback HTTP

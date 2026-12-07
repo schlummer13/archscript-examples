@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="as-diagram as-theme-light" viewBox="0 0 1020 996" width="1020" height="996" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif"><style>
+.as-diagram{background:#ffffff}
+.as-shape{stroke-width:1.2}
+.as-dashed{stroke-dasharray:5 3}
+.as-line,.as-icon{fill:none;stroke-width:1.2}
+.as-halo{fill:none;stroke-width:6;opacity:.12}
+.as-name{fill:#111111;font-size:13px;font-weight:600}
+.as-meta,.as-desc{fill:#6b7280;font-size:11px}
+.as-meta{font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;}
+.as-tags{fill:#2563eb;font-size:11px;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-container-frame{stroke-width:1;stroke-dasharray:6 4}
+.as-container-title{fill:#6b7280;font-size:11px;font-weight:700;letter-spacing:.12em;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-edge path{fill:none;stroke-width:1.4}
+.as-edge-label rect{fill:#ffffff;}
+.as-edge-label text{fill:#111111;font-size:11px;}
+.as-title{fill:#111111;font-size:20px;font-weight:700}
+.as-kind-server .as-container-frame{stroke-dasharray:none;stroke-width:1.5}
+.as-kind-container .as-container-frame{stroke-dasharray:none;stroke-width:1.2}
+.as-kind-cluster .as-container-frame{stroke-dasharray:2 4;stroke-width:1.6}
+.as-container-subtitle{fill:#6b7280;font-size:10px;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-container-empty{fill:#6b7280;font-size:11px;opacity:.7}
+.as-container-icon{fill:none;stroke-width:1.3}
+.as-status-planned .as-shape{stroke-dasharray:6 4}
+.as-status-deprecated{opacity:.6}
+.as-status-retired{opacity:.4}
+.as-status-retired .as-name{text-decoration:line-through}
+.as-mark text{font-size:9px;font-weight:700;letter-spacing:.04em;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;text-transform:uppercase}
+.as-mark rect{stroke-width:1}
+.as-change-ring{fill:none;stroke-width:2.2}
+.as-change-removed{opacity:.55}
+.as-change-removed .as-shape{stroke-dasharray:4 3}
+.as-edge.as-change-removed path{stroke-dasharray:5 4}
+.as-edge.as-status-deprecated path,.as-edge.as-status-retired path,.as-edge.as-status-planned path{stroke-dasharray:6 4}
+.as-edge.as-virtual path{stroke-dasharray:3 4}
+.as-dim{opacity:.22}
+.as-in-flow .as-shape{stroke-width:2}
+.as-edge.as-in-flow path:not(.as-hit){stroke-width:2.4}
+.as-step circle{stroke-width:1.5}
+.as-step text{font-size:10px;font-weight:700;fill:#ffffff}
+.as-imported .as-shape{stroke-dasharray:1 3}
+
+</style><defs><marker id="as-arrow-3f3f46" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3f3f46"/></marker><marker id="as-arrow-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="as-arrow-22c55e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker><marker id="as-arrow-f59e0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker><marker id="as-arrow-ef4444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef4444"/></marker></defs><rect width="1020" height="996" fill="#ffffff"/><g transform="translate(0,0)"><g class="as-containers"><g class="as-container as-kind-domain"><rect class="as-container-frame" x="289" y="429" width="261" height="242" rx="4" style="fill:#fafafa;stroke:#a3a3a3"/></g><g class="as-container as-kind-domain"><rect class="as-container-frame" x="594" y="429" width="271" height="259" rx="4" style="fill:#fafafa;stroke:#a3a3a3"/></g><g class="as-container as-kind-environment"><rect class="as-container-frame" x="696" y="842" width="300" height="130" rx="4" style="fill:#fafafa;stroke:#a3a3a3"/></g></g><g class="as-edges"><g class="as-edge"><path d="M420,80 L420,224" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g><g class="as-edge"><path d="M387,280 L387,302 L135,302 L135,429" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g><g class="as-edge"><path d="M420,280 L419.5,424 L419.5,471" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g><g class="as-edge"><path d="M452,280 L452,302 L747,302 L747,471" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g><g class="as-edge"><path d="M419.5,527 L419.5,583" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g><g class="as-edge"><path d="M724,527 L724,583" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g><g class="as-edge"><path d="M770,527 L770,537 L846,537 L846,884" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g></g><g class="as-container-titles"><g class="as-container-head as-kind-domain"><text class="as-container-title" x="303" y="449">DOMAIN · Billing</text></g><g class="as-container-head as-kind-domain"><text class="as-container-title" x="608" y="449">DOMAIN · Projects</text></g><g class="as-container-head as-kind-environment"><text class="as-container-title" x="710" y="862">ENVIRONMENT · Enterprise</text></g></g><g class="as-nodes"><g class="as-node as-component" transform="translate(351,24)"><title>Customer App — frontend
+monitoring: Grafana
+owner: Web Team
+tech: React</title><rect class="as-shape" style="fill:#ffffff;stroke:#111111" width="138" height="56" rx="3"/><text class="as-name" x="69" y="25" text-anchor="middle">Customer App</text><text class="as-meta" x="69" y="40" text-anchor="middle">frontend · React</text></g><g class="as-node as-component" transform="translate(354,224)"><title>API Gateway — gateway
+monitoring: Grafana
+owner: Platform Team
+tech: Envoy</title><rect class="as-shape" style="fill:#ffffff;stroke:#111111" width="131" height="56" rx="3"/><text class="as-name" x="65.5" y="25" text-anchor="middle">API Gateway</text><text class="as-meta" x="65.5" y="40" text-anchor="middle">gateway · Envoy</text></g><g class="as-node as-rectangle" transform="translate(24,429)"><title>Tenant Directory — identity_provider
+monitoring: Grafana
+owner: Platform Team
+tech: Keycloak</title><rect class="as-shape as-dashed" style="fill:#ffffff;stroke:#111111" width="221" height="56" rx="3"/><text class="as-name" x="110.5" y="25" text-anchor="middle">Tenant Directory</text><text class="as-meta" x="110.5" y="40" text-anchor="middle">identity_provider · Keycloak</text></g><g class="as-node as-component" transform="translate(350.5,471)"><title>Billing Service — service
+monitoring: Grafana
+owner: Billing Team
+tech: Kotlin</title><rect class="as-shape" style="fill:#ffffff;stroke:#111111" width="138" height="56" rx="3"/><text class="as-name" x="69" y="25" text-anchor="middle">Billing Service</text><text class="as-meta" x="69" y="40" text-anchor="middle">service · Kotlin</text></g><g class="as-node as-database" transform="translate(307,583)"><title>Billing DB (schema per tenant) — database
+monitoring: Grafana
+owner: Billing Team
+tech: PostgreSQL</title><path class="as-shape" style="fill:#ffffff;stroke:#111111" d="M0,8 a112.5,8 0 0,1 225,0 v54 a112.5,8 0 0,1 -225,0 z"/><path class="as-line" style="stroke:#111111" d="M0,8 a112.5,8 0 0,0 225,0"/><text class="as-name" x="112.5" y="33" text-anchor="middle">Billing DB (schema per tenant)</text><text class="as-meta" x="112.5" y="48" text-anchor="middle">database · PostgreSQL</text></g><g class="as-node as-component" transform="translate(678,471)"><title>Projects Service — service
+monitoring: Grafana
+owner: Projects Team
+tech: Kotlin</title><rect class="as-shape" style="fill:#ffffff;stroke:#111111" width="138" height="56" rx="3"/><text class="as-name" x="69" y="25" text-anchor="middle">Projects Service</text><text class="as-meta" x="69" y="40" text-anchor="middle">service · Kotlin</text></g><g class="as-node as-database" transform="translate(612,583)"><title>Projects DB (pooled, row-level security) — database
+monitoring: Grafana
+owner: Projects Team
+tech: PostgreSQL</title><path class="as-shape" style="fill:#ffffff;stroke:#111111" d="M0,8 a112,8 0 0,1 224,0 v71 a112,8 0 0,1 -224,0 z"/><path class="as-line" style="stroke:#111111" d="M0,8 a112,8 0 0,0 224,0"/><text class="as-name" x="112" y="33" text-anchor="middle">Projects DB (pooled, row-level</text><text class="as-name" x="112" y="50" text-anchor="middle">security)</text><text class="as-meta" x="112" y="65" text-anchor="middle">database · PostgreSQL</text></g><g class="as-node as-database" transform="translate(714,884)"><title>Dedicated DB (per enterprise tenant) — database
+monitoring: Grafana
+owner: Platform Team
+tech: PostgreSQL</title><path class="as-shape" style="fill:#ffffff;stroke:#111111" d="M0,8 a132,8 0 0,1 264,0 v54 a132,8 0 0,1 -264,0 z"/><path class="as-line" style="stroke:#111111" d="M0,8 a132,8 0 0,0 264,0"/><text class="as-name" x="132" y="33" text-anchor="middle">Dedicated DB (per enterprise tenant)</text><text class="as-meta" x="132" y="48" text-anchor="middle">database · PostgreSQL</text></g></g><g class="as-edge-labels"><g class="as-edge-label"><rect x="369" y="144" width="47" height="16" rx="3"/><text x="392.5" y="156" text-anchor="middle">HTTPS</text></g><g class="as-edge-label"><rect x="51" y="344" width="80" height="16" rx="3"/><text x="91" y="356" text-anchor="middle">resolve tenant</text></g><g class="as-edge-label"><rect x="376" y="344" width="40" height="16" rx="3"/><text x="396" y="356" text-anchor="middle">REST</text></g><g class="as-edge-label"><rect x="703" y="344" width="40" height="16" rx="3"/><text x="723" y="356" text-anchor="middle">REST</text></g><g class="as-edge-label"><rect x="384.5" y="547" width="33" height="16" rx="3"/><text x="401" y="559" text-anchor="middle">SQL</text></g><g class="as-edge-label"><rect x="689" y="547" width="33" height="16" rx="3"/><text x="705.5" y="559" text-anchor="middle">SQL</text></g><g class="as-edge-label"><rect x="809" y="757" width="33" height="16" rx="3"/><text x="825.5" y="769" text-anchor="middle">SQL</text></g></g><g class="as-overlay"></g></g></svg>

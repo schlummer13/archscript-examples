@@ -1,0 +1,23 @@
+project Shop
+
+element user "Customers" as customers
+element frontend "Storefront" as storefront {
+  tech "Server-rendered PHP"
+  owner "Shop Team"
+  tags [production]
+}
+element application "Shop Monolith" as monolith {
+  tech "PHP"
+  owner "Shop Team"
+  description "catalog, cart, checkout, invoices, shipping"
+  tags [critical, production]
+}
+element database "Shop DB" as db {
+  tech "MySQL"
+  owner "Shop Team"
+  tags [production]
+}
+
+relation customers -> storefront : HTTPS
+relation storefront -> monolith : in-process
+relation monolith -> db : SQL

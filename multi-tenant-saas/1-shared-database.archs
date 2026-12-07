@@ -1,0 +1,40 @@
+project SaaS
+
+element frontend "Customer App" as app {
+  tech "React"
+  owner "Web Team"
+  monitoring "Grafana"
+  tags [production]
+}
+
+domain Billing {
+  element service "Billing Service" as billing {
+    tech "Kotlin"
+    owner "Billing Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+}
+
+domain Projects {
+  element service "Projects Service" as projects {
+    tech "Kotlin"
+    owner "Projects Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+}
+
+domain Platform {
+  element database "Shared DB (tenant_id column)" as shared_db {
+    tech "PostgreSQL"
+    owner "Platform Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+}
+
+relation app -> billing : REST
+relation app -> projects : REST
+relation billing -> shared_db : SQL
+relation projects -> shared_db : SQL

@@ -1,0 +1,86 @@
+project TicketShop
+
+element user "Fans" as fans
+
+boundary Edge {
+  element cdn "CDN" as cdn {
+    tech "Cloudflare"
+    owner "Platform Team"
+    monitoring "Cloudflare"
+    tags [production]
+  }
+  element gateway "Waiting Room" as waiting_room {
+    tech "Queue-it style token gate"
+    owner "Platform Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+  element gateway "Webhook Ingress" as webhooks {
+    tech "API Gateway + signature check"
+    owner "Payments Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+}
+
+domain Sales {
+  element frontend "Ticket Shop" as shop {
+    tech "Next.js"
+    owner "Web Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+  element service "Inventory Service" as inventory {
+    tech "Go"
+    owner "Sales Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+  element cache "Seat Reservations" as reservations {
+    tech "Redis"
+    owner "Sales Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+  element service "Order Service" as orders {
+    tech "Go"
+    owner "Sales Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+  element database "Orders DB" as orders_db {
+    tech "PostgreSQL"
+    owner "Sales Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+}
+
+domain Payments {
+  element queue "Payment Jobs" as payment_jobs {
+    tech "SQS"
+    owner "Payments Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+  element worker "Payment Worker" as payment_worker {
+    tech "Go"
+    owner "Payments Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+  element external_api "Payment Provider" as psp
+}
+
+relation fans -> cdn : HTTPS
+relation cdn -> waiting_room : HTTPS
+relation waiting_room -> shop : HTTPS
+relation shop -> inventory : reserve seat
+relation inventory -> reservations : SET NX + TTL
+relation shop -> orders : checkout
+relation orders -> orders_db : SQL
+relation orders -> payment_jobs : enqueue
+relation payment_worker -> payment_jobs : consume
+relation payment_worker -> psp : HTTPS
+relation psp -> webhooks : webhook HTTPS
+relation webhooks -> orders : payment status

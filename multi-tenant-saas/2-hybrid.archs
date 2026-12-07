@@ -1,0 +1,67 @@
+project SaaS
+
+element frontend "Customer App" as app {
+  tech "React"
+  owner "Web Team"
+  monitoring "Grafana"
+  tags [production]
+}
+element gateway "API Gateway" as gateway {
+  tech "Envoy"
+  owner "Platform Team"
+  monitoring "Grafana"
+  tags [critical, production]
+}
+element identity_provider "Tenant Directory" as tenants {
+  tech "Keycloak"
+  owner "Platform Team"
+  monitoring "Grafana"
+  tags [critical, production]
+}
+
+domain Billing {
+  element service "Billing Service" as billing {
+    tech "Kotlin"
+    owner "Billing Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+  element database "Billing DB (schema per tenant)" as billing_db {
+    tech "PostgreSQL"
+    owner "Billing Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+}
+
+domain Projects {
+  element service "Projects Service" as projects {
+    tech "Kotlin"
+    owner "Projects Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+  element database "Projects DB (pooled, row-level security)" as projects_db {
+    tech "PostgreSQL"
+    owner "Projects Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+}
+
+environment Enterprise {
+  element database "Dedicated DB (per enterprise tenant)" as dedicated_db {
+    tech "PostgreSQL"
+    owner "Platform Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+}
+
+relation app -> gateway : HTTPS
+relation gateway -> tenants : resolve tenant
+relation gateway -> billing : REST
+relation gateway -> projects : REST
+relation billing -> billing_db : SQL
+relation projects -> projects_db : SQL
+relation projects -> dedicated_db : SQL

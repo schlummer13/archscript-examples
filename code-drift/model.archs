@@ -1,0 +1,17 @@
+project Shop
+
+element frontend "Web Shop" as web {
+  owner "Web Team"
+  code "code-drift/apps/web/**"
+}
+element service "Order API" as orders {
+  owner "Team Orders"
+  code "code-drift/services/orders/**"
+}
+element database "Orders DB" as orders_db {
+  owner "Team Orders"
+  code "code-drift/services/db/**"
+}
+
+relation web -> orders : HTTPS
+relation orders -> orders_db : SQL

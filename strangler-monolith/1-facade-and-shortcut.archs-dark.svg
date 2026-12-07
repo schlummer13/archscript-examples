@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="as-diagram as-theme-dark" viewBox="0 0 547 910" width="547" height="910" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif"><style>
+.as-diagram{background:#111111}
+.as-shape{stroke-width:1.2}
+.as-dashed{stroke-dasharray:5 3}
+.as-line,.as-icon{fill:none;stroke-width:1.2}
+.as-halo{fill:none;stroke-width:6;opacity:.12}
+.as-name{fill:#f3f4f6;font-size:13px;font-weight:600}
+.as-meta,.as-desc{fill:#9ca3af;font-size:11px}
+.as-meta{font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;}
+.as-tags{fill:#60a5fa;font-size:11px;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-container-frame{stroke-width:1;stroke-dasharray:6 4}
+.as-container-title{fill:#9ca3af;font-size:11px;font-weight:700;letter-spacing:.12em;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-edge path{fill:none;stroke-width:1.4}
+.as-edge-label rect{fill:#111111;}
+.as-edge-label text{fill:#f3f4f6;font-size:11px;}
+.as-title{fill:#f3f4f6;font-size:20px;font-weight:700}
+.as-kind-server .as-container-frame{stroke-dasharray:none;stroke-width:1.5}
+.as-kind-container .as-container-frame{stroke-dasharray:none;stroke-width:1.2}
+.as-kind-cluster .as-container-frame{stroke-dasharray:2 4;stroke-width:1.6}
+.as-container-subtitle{fill:#9ca3af;font-size:10px;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-container-empty{fill:#9ca3af;font-size:11px;opacity:.7}
+.as-container-icon{fill:none;stroke-width:1.3}
+.as-status-planned .as-shape{stroke-dasharray:6 4}
+.as-status-deprecated{opacity:.6}
+.as-status-retired{opacity:.4}
+.as-status-retired .as-name{text-decoration:line-through}
+.as-mark text{font-size:9px;font-weight:700;letter-spacing:.04em;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;text-transform:uppercase}
+.as-mark rect{stroke-width:1}
+.as-change-ring{fill:none;stroke-width:2.2}
+.as-change-removed{opacity:.55}
+.as-change-removed .as-shape{stroke-dasharray:4 3}
+.as-edge.as-change-removed path{stroke-dasharray:5 4}
+.as-edge.as-status-deprecated path,.as-edge.as-status-retired path,.as-edge.as-status-planned path{stroke-dasharray:6 4}
+.as-edge.as-virtual path{stroke-dasharray:3 4}
+.as-dim{opacity:.22}
+.as-in-flow .as-shape{stroke-width:2}
+.as-edge.as-in-flow path:not(.as-hit){stroke-width:2.4}
+.as-step circle{stroke-width:1.5}
+.as-step text{font-size:10px;font-weight:700;fill:#ffffff}
+.as-imported .as-shape{stroke-dasharray:1 3}
+
+</style><defs><marker id="as-arrow-d4d4d8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4d4d8"/></marker><marker id="as-arrow-60a5fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/></marker><marker id="as-arrow-22c55e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker><marker id="as-arrow-f59e0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker><marker id="as-arrow-ef4444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef4444"/></marker></defs><rect width="547" height="910" fill="#111111"/><g transform="translate(0,0)"><g class="as-containers"><g class="as-container as-kind-boundary"><rect class="as-container-frame" x="80" y="333.7" width="179" height="116" rx="4" style="fill:#141414;stroke:#525252"/></g><g class="as-container as-kind-domain"><rect class="as-container-frame" x="304" y="644" width="200.5" height="242" rx="4" style="fill:#141414;stroke:#525252"/></g><g class="as-container as-kind-domain"><rect class="as-container-frame" x="24" y="644" width="236" height="242" rx="4" style="fill:#141414;stroke:#525252"/></g><g class="as-container as-kind-domain"><rect class="as-container-frame" x="303" y="248" width="220" height="242" rx="4" style="fill:#141414;stroke:#525252"/></g></g><g class="as-edges"><g class="as-edge"><path d="M164,104 L163.5,328.7 L163.5,375.7" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M141.7,431.7 L142,454.7 L142,686" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M185.3,431.7 L185,454.7 L185,517 L364,517 L364,597 L395,597 L394.5,639 L394.5,686" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M142,742 L142,798" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M394.5,742 L394.5,798" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M453.5,346 L453.5,356 L504,356 L504,597 L477,597 L477,788 L440.5,788 L440.5,798" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M407.5,346 L407.5,402" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g></g><g class="as-container-titles"><g class="as-container-head as-kind-boundary"><text class="as-container-title" x="94" y="353.7">BOUNDARY · Edge</text></g><g class="as-container-head as-kind-domain"><text class="as-container-title" x="318" y="664">DOMAIN · Legacy</text></g><g class="as-container-head as-kind-domain"><text class="as-container-title" x="38" y="664">DOMAIN · Catalog</text></g><g class="as-container-head as-kind-domain"><text class="as-container-title" x="317" y="268">DOMAIN · Shipping</text></g></g><g class="as-nodes"><g class="as-node as-actor" transform="translate(104,24)"><title>Customers — user</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="120" height="80" rx="10"/><circle class="as-icon" style="stroke:#e5e7eb" cx="60" cy="13" r="5"/><path class="as-icon" style="stroke:#e5e7eb" d="M51,30 a9,8 0 0,1 18,0"/><text class="as-name" x="60" y="49" text-anchor="middle">Customers</text><text class="as-meta" x="60" y="64" text-anchor="middle">user</text></g><g class="as-node as-component" transform="translate(98,375.7)"><title>Routing Facade — gateway
+monitoring: Grafana
+owner: Platform Team
+tech: nginx</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="131" height="56" rx="3"/><text class="as-name" x="65.5" y="25" text-anchor="middle">Routing Facade</text><text class="as-meta" x="65.5" y="40" text-anchor="middle">gateway · nginx</text></g><g class="as-node as-component" transform="translate(322,686)"><title>Shop Monolith — application
+description: cart, checkout, invoices
+monitoring: Grafana
+owner: Shop Team
+tech: PHP</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="145" height="56" rx="3"/><text class="as-name" x="72.5" y="25" text-anchor="middle">Shop Monolith</text><text class="as-meta" x="72.5" y="40" text-anchor="middle">application · PHP</text></g><g class="as-node as-database" transform="translate(348.5,798)"><title>Shop DB — database
+monitoring: Grafana
+owner: Shop Team
+tech: MySQL</title><path class="as-shape" style="fill:#171717;stroke:#e5e7eb" d="M0,8 a69,8 0 0,1 138,0 v54 a69,8 0 0,1 -138,0 z"/><path class="as-line" style="stroke:#e5e7eb" d="M0,8 a69,8 0 0,0 138,0"/><text class="as-name" x="69" y="33" text-anchor="middle">Shop DB</text><text class="as-meta" x="69" y="48" text-anchor="middle">database · MySQL</text></g><g class="as-node as-component" transform="translate(77,686)"><title>Catalog Service — service
+monitoring: Grafana
+owner: Catalog Team
+tech: Go</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="130" height="56" rx="3"/><text class="as-name" x="65" y="25" text-anchor="middle">Catalog Service</text><text class="as-meta" x="65" y="40" text-anchor="middle">service · Go</text></g><g class="as-node as-database" transform="translate(42,798)"><title>Product Search — search_index
+monitoring: Grafana
+owner: Catalog Team
+tech: OpenSearch</title><path class="as-shape" style="fill:#171717;stroke:#e5e7eb" d="M0,8 a100,8 0 0,1 200,0 v54 a100,8 0 0,1 -200,0 z"/><path class="as-line" style="stroke:#e5e7eb" d="M0,8 a100,8 0 0,0 200,0"/><text class="as-name" x="100" y="33" text-anchor="middle">Product Search</text><text class="as-meta" x="100" y="48" text-anchor="middle">search_index · OpenSearch</text></g><g class="as-node as-component" transform="translate(361.5,290)"><title>Shipping Service — service
+monitoring: Grafana
+owner: Fulfilment Team
+tech: Go</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="138" height="56" rx="3"/><text class="as-name" x="69" y="25" text-anchor="middle">Shipping Service</text><text class="as-meta" x="69" y="40" text-anchor="middle">service · Go</text></g><g class="as-node as-database" transform="translate(321,402)"><title>Shipping DB — database
+monitoring: Grafana
+owner: Fulfilment Team
+tech: PostgreSQL</title><path class="as-shape" style="fill:#171717;stroke:#e5e7eb" d="M0,8 a86.5,8 0 0,1 173,0 v54 a86.5,8 0 0,1 -173,0 z"/><path class="as-line" style="stroke:#e5e7eb" d="M0,8 a86.5,8 0 0,0 173,0"/><text class="as-name" x="86.5" y="33" text-anchor="middle">Shipping DB</text><text class="as-meta" x="86.5" y="48" text-anchor="middle">database · PostgreSQL</text></g></g><g class="as-edge-labels"><g class="as-edge-label"><rect x="113" y="168" width="47" height="16" rx="3"/><text x="136.5" y="180" text-anchor="middle">HTTPS</text></g><g class="as-edge-label"><rect x="82" y="559" width="56" height="16" rx="3"/><text x="110" y="571" text-anchor="middle">/products</text></g><g class="as-edge-label"><rect x="276" y="559" width="84" height="16" rx="3"/><text x="318" y="571" text-anchor="middle">everything else</text></g><g class="as-edge-label"><rect x="102" y="762" width="38" height="16" rx="3"/><text x="121" y="774" text-anchor="middle">query</text></g><g class="as-edge-label"><rect x="359.5" y="762" width="33" height="16" rx="3"/><text x="376" y="774" text-anchor="middle">SQL</text></g><g class="as-edge-label"><rect x="406" y="559" width="94" height="16" rx="3"/><text x="453" y="571" text-anchor="middle">polls orders table</text></g><g class="as-edge-label"><rect x="372.5" y="366" width="33" height="16" rx="3"/><text x="389" y="378" text-anchor="middle">SQL</text></g></g><g class="as-overlay"></g></g></svg>

@@ -1,0 +1,70 @@
+project Orders
+
+element frontend "Checkout" as checkout {
+  tech "React"
+  owner "Web Team"
+  monitoring "Grafana"
+  tags [production]
+}
+
+domain Ordering {
+  element service "Order Service" as orders {
+    tech "Java"
+    owner "Orders Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+  element database "Orders DB (orders + outbox table)" as orders_db {
+    tech "PostgreSQL"
+    owner "Orders Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+  element worker "Outbox Relay" as relay {
+    tech "Debezium"
+    owner "Orders Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+}
+
+element event_bus "Event Bus" as bus {
+  tech "Kafka"
+  owner "Platform Team"
+  monitoring "Grafana"
+  tags [critical, production]
+}
+
+domain Fulfilment {
+  element service "Warehouse Service" as warehouse {
+    tech "Go"
+    owner "Fulfilment Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+  element database "Processed Events" as processed {
+    tech "PostgreSQL"
+    owner "Fulfilment Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+}
+
+domain Notifications {
+  element worker "Mailer" as mailer {
+    tech "Node.js"
+    owner "CRM Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+  element external_api "E-mail Provider" as mail_provider
+}
+
+relation checkout -> orders : POST /orders
+relation orders -> orders_db : one transaction
+relation relay -> orders_db : read outbox (CDC)
+relation relay -> bus : OrderPlaced
+relation warehouse -> bus : consume
+relation warehouse -> processed : dedupe by event id
+relation mailer -> bus : consume
+relation mailer -> mail_provider : HTTPS

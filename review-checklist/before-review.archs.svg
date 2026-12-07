@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="as-diagram as-theme-light" viewBox="0 0 493 680" width="493" height="680" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif"><style>
+.as-diagram{background:#ffffff}
+.as-shape{stroke-width:1.2}
+.as-dashed{stroke-dasharray:5 3}
+.as-line,.as-icon{fill:none;stroke-width:1.2}
+.as-halo{fill:none;stroke-width:6;opacity:.12}
+.as-name{fill:#111111;font-size:13px;font-weight:600}
+.as-meta,.as-desc{fill:#6b7280;font-size:11px}
+.as-meta{font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;}
+.as-tags{fill:#2563eb;font-size:11px;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-container-frame{stroke-width:1;stroke-dasharray:6 4}
+.as-container-title{fill:#6b7280;font-size:11px;font-weight:700;letter-spacing:.12em;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-edge path{fill:none;stroke-width:1.4}
+.as-edge-label rect{fill:#ffffff;}
+.as-edge-label text{fill:#111111;font-size:11px;}
+.as-title{fill:#111111;font-size:20px;font-weight:700}
+.as-kind-server .as-container-frame{stroke-dasharray:none;stroke-width:1.5}
+.as-kind-container .as-container-frame{stroke-dasharray:none;stroke-width:1.2}
+.as-kind-cluster .as-container-frame{stroke-dasharray:2 4;stroke-width:1.6}
+.as-container-subtitle{fill:#6b7280;font-size:10px;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-container-empty{fill:#6b7280;font-size:11px;opacity:.7}
+.as-container-icon{fill:none;stroke-width:1.3}
+.as-status-planned .as-shape{stroke-dasharray:6 4}
+.as-status-deprecated{opacity:.6}
+.as-status-retired{opacity:.4}
+.as-status-retired .as-name{text-decoration:line-through}
+.as-mark text{font-size:9px;font-weight:700;letter-spacing:.04em;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;text-transform:uppercase}
+.as-mark rect{stroke-width:1}
+.as-change-ring{fill:none;stroke-width:2.2}
+.as-change-removed{opacity:.55}
+.as-change-removed .as-shape{stroke-dasharray:4 3}
+.as-edge.as-change-removed path{stroke-dasharray:5 4}
+.as-edge.as-status-deprecated path,.as-edge.as-status-retired path,.as-edge.as-status-planned path{stroke-dasharray:6 4}
+.as-edge.as-virtual path{stroke-dasharray:3 4}
+.as-dim{opacity:.22}
+.as-in-flow .as-shape{stroke-width:2}
+.as-edge.as-in-flow path:not(.as-hit){stroke-width:2.4}
+.as-step circle{stroke-width:1.5}
+.as-step text{font-size:10px;font-weight:700;fill:#ffffff}
+.as-imported .as-shape{stroke-dasharray:1 3}
+
+</style><defs><marker id="as-arrow-3f3f46" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3f3f46"/></marker><marker id="as-arrow-2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="as-arrow-22c55e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker><marker id="as-arrow-f59e0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker><marker id="as-arrow-ef4444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef4444"/></marker></defs><rect width="493" height="680" fill="#ffffff"/><g transform="translate(0,0)"><g class="as-containers"><g class="as-container as-kind-domain"><rect class="as-container-frame" x="24" y="499" width="367" height="130" rx="4" style="fill:#fafafa;stroke:#a3a3a3"/></g><g class="as-container as-kind-domain"><rect class="as-container-frame" x="215" y="229" width="187" height="116" rx="4" style="fill:#fafafa;stroke:#a3a3a3"/></g></g><g class="as-edges"><g class="as-edge"><path d="M88,345 L88,545.7" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g><g class="as-edge"><path d="M129,345 L129,382 L258,382 L257.7,494 L257.7,541" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g><g class="as-edge"><path d="M313,327 L313,452 L315,452 L315.3,494 L315.3,541" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g><g class="as-edge"><path d="M273,327 L273,372 L147,372 L147,452 L134,452 L134,545.7" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g><g class="as-edge"><path d="M111,601.7 L111,656 L424,656 L424,182 L313,182 L313,271" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g><g class="as-edge"><path d="M273,80 L273,271" marker-end="url(#as-arrow-3f3f46)" style="stroke:#3f3f46"/></g></g><g class="as-container-titles"><g class="as-container-head as-kind-domain"><text class="as-container-title" x="38" y="519">DOMAIN · Listings</text></g><g class="as-container-head as-kind-domain"><text class="as-container-title" x="229" y="249">DOMAIN · Finance</text></g></g><g class="as-nodes"><g class="as-node as-component" transform="translate(46,289)"><title>Seller Portal — frontend
+tech: Vue</title><rect class="as-shape" style="fill:#ffffff;stroke:#111111" width="125" height="56" rx="3"/><text class="as-name" x="62.5" y="25" text-anchor="middle">Seller Portal</text><text class="as-meta" x="62.5" y="40" text-anchor="middle">frontend · Vue</text></g><g class="as-node as-component" transform="translate(42,545.7)"><title>Listings API — service
+tech: Python</title><rect class="as-shape" style="fill:#ffffff;stroke:#111111" width="138" height="56" rx="3"/><text class="as-name" x="69" y="25" text-anchor="middle">Listings API</text><text class="as-meta" x="69" y="40" text-anchor="middle">service · Python</text></g><g class="as-node as-database" transform="translate(200,541)"><title>Listings DB — database
+tech: PostgreSQL</title><path class="as-shape" style="fill:#ffffff;stroke:#111111" d="M0,8 a86.5,8 0 0,1 173,0 v54 a86.5,8 0 0,1 -173,0 z"/><path class="as-line" style="stroke:#111111" d="M0,8 a86.5,8 0 0,0 173,0"/><text class="as-name" x="86.5" y="33" text-anchor="middle">Listings DB</text><text class="as-meta" x="86.5" y="48" text-anchor="middle">database · PostgreSQL</text></g><g class="as-node as-component" transform="translate(233,271)"><title>Payouts API — service
+owner: Finance Team</title><rect class="as-shape" style="fill:#ffffff;stroke:#111111" width="120" height="56" rx="3"/><text class="as-name" x="60" y="25" text-anchor="middle">Payouts API</text><text class="as-meta" x="60" y="40" text-anchor="middle">service</text></g><g class="as-node as-rectangle" transform="translate(213,24)"><title>Bank — external_api</title><rect class="as-shape as-dashed" style="fill:#ffffff;stroke:#111111" width="120" height="56" rx="3"/><text class="as-name" x="60" y="25" text-anchor="middle">Bank</text><text class="as-meta" x="60" y="40" text-anchor="middle">external_api</text></g></g><g class="as-edge-labels"><g class="as-edge-label"><rect x="44" y="414" width="40" height="16" rx="3"/><text x="64" y="426" text-anchor="middle">REST</text></g><g class="as-edge-label"><rect x="221" y="414" width="33" height="16" rx="3"/><text x="237.5" y="426" text-anchor="middle">SQL</text></g><g class="as-edge-label"><rect x="276" y="414" width="33" height="16" rx="3"/><text x="292.5" y="426" text-anchor="middle">SQL</text></g><g class="as-edge-label"><rect x="103" y="414" width="40" height="16" rx="3"/><text x="123" y="426" text-anchor="middle">REST</text></g><g class="as-edge-label"><rect x="429" y="414" width="40" height="16" rx="3"/><text x="449" y="426" text-anchor="middle">REST</text></g><g class="as-edge-label"><rect x="187" y="144" width="82" height="16" rx="3"/><text x="228" y="156" text-anchor="middle">callback HTTP</text></g></g><g class="as-overlay"></g></g></svg>

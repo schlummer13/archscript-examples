@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="as-diagram as-theme-dark" viewBox="0 0 735 1422" width="735" height="1422" font-family="Inter, ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif"><style>
+.as-diagram{background:#111111}
+.as-shape{stroke-width:1.2}
+.as-dashed{stroke-dasharray:5 3}
+.as-line,.as-icon{fill:none;stroke-width:1.2}
+.as-halo{fill:none;stroke-width:6;opacity:.12}
+.as-name{fill:#f3f4f6;font-size:13px;font-weight:600}
+.as-meta,.as-desc{fill:#9ca3af;font-size:11px}
+.as-meta{font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;}
+.as-tags{fill:#60a5fa;font-size:11px;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-container-frame{stroke-width:1;stroke-dasharray:6 4}
+.as-container-title{fill:#9ca3af;font-size:11px;font-weight:700;letter-spacing:.12em;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-edge path{fill:none;stroke-width:1.4}
+.as-edge-label rect{fill:#111111;}
+.as-edge-label text{fill:#f3f4f6;font-size:11px;}
+.as-title{fill:#f3f4f6;font-size:20px;font-weight:700}
+.as-kind-server .as-container-frame{stroke-dasharray:none;stroke-width:1.5}
+.as-kind-container .as-container-frame{stroke-dasharray:none;stroke-width:1.2}
+.as-kind-cluster .as-container-frame{stroke-dasharray:2 4;stroke-width:1.6}
+.as-container-subtitle{fill:#9ca3af;font-size:10px;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+.as-container-empty{fill:#9ca3af;font-size:11px;opacity:.7}
+.as-container-icon{fill:none;stroke-width:1.3}
+.as-status-planned .as-shape{stroke-dasharray:6 4}
+.as-status-deprecated{opacity:.6}
+.as-status-retired{opacity:.4}
+.as-status-retired .as-name{text-decoration:line-through}
+.as-mark text{font-size:9px;font-weight:700;letter-spacing:.04em;font-family:&quot;SF Mono&quot;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;text-transform:uppercase}
+.as-mark rect{stroke-width:1}
+.as-change-ring{fill:none;stroke-width:2.2}
+.as-change-removed{opacity:.55}
+.as-change-removed .as-shape{stroke-dasharray:4 3}
+.as-edge.as-change-removed path{stroke-dasharray:5 4}
+.as-edge.as-status-deprecated path,.as-edge.as-status-retired path,.as-edge.as-status-planned path{stroke-dasharray:6 4}
+.as-edge.as-virtual path{stroke-dasharray:3 4}
+.as-dim{opacity:.22}
+.as-in-flow .as-shape{stroke-width:2}
+.as-edge.as-in-flow path:not(.as-hit){stroke-width:2.4}
+.as-step circle{stroke-width:1.5}
+.as-step text{font-size:10px;font-weight:700;fill:#ffffff}
+.as-imported .as-shape{stroke-dasharray:1 3}
+
+</style><defs><marker id="as-arrow-d4d4d8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d4d4d8"/></marker><marker id="as-arrow-60a5fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#60a5fa"/></marker><marker id="as-arrow-22c55e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker><marker id="as-arrow-f59e0b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker><marker id="as-arrow-ef4444" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ef4444"/></marker></defs><rect width="735" height="1422" fill="#111111"/><g transform="translate(0,0)"><g class="as-containers"><g class="as-container as-kind-boundary"><rect class="as-container-frame" x="24" y="253" width="565.5" height="228" rx="4" style="fill:#141414;stroke:#525252"/></g><g class="as-container as-kind-domain"><rect class="as-container-frame" x="128" y="635" width="387" height="354" rx="4" style="fill:#141414;stroke:#525252"/></g><g class="as-container as-kind-domain"><rect class="as-container-frame" x="247" y="1143" width="343" height="228" rx="4" style="fill:#141414;stroke:#525252"/></g></g><g class="as-edges"><g class="as-edge"><path d="M177,104 L176.5,248 L176.5,295" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M176.5,351 L176.5,407" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M176.5,463 L177,486 L177,588 L325,588 L324.5,630 L324.5,677" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M299.2,733 L299.2,743 L230,743 L230,789" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M230,845 L230,901" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M349.8,733 L349.8,779 L370.5,779 L370.5,789" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M410.5,845 L410.5,901" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M370.5,845 L370.5,855 L313,855 L313,1297" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M381,1241 L381,1287 L361,1287 L361,1297" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M426,1241 L426,1251 L500.5,1251 L500.5,1297" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M500.5,1353 L501,1376 L501,1398 L612,1398 L612,206 L424,206 L423.5,248 L423.5,295" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g><g class="as-edge"><path d="M423.5,351 L424,486 L424,508 L411,508 L410.5,630 L410.5,789" marker-end="url(#as-arrow-d4d4d8)" style="stroke:#d4d4d8"/></g></g><g class="as-container-titles"><g class="as-container-head as-kind-boundary"><text class="as-container-title" x="38" y="273">BOUNDARY · Edge</text></g><g class="as-container-head as-kind-domain"><text class="as-container-title" x="142" y="655">DOMAIN · Sales</text></g><g class="as-container-head as-kind-domain"><text class="as-container-title" x="261" y="1163">DOMAIN · Payments</text></g></g><g class="as-nodes"><g class="as-node as-actor" transform="translate(117,24)"><title>Fans — user</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="120" height="80" rx="10"/><circle class="as-icon" style="stroke:#e5e7eb" cx="60" cy="13" r="5"/><path class="as-icon" style="stroke:#e5e7eb" d="M51,30 a9,8 0 0,1 18,0"/><text class="as-name" x="60" y="49" text-anchor="middle">Fans</text><text class="as-meta" x="60" y="64" text-anchor="middle">user</text></g><g class="as-node as-cloud" transform="translate(97.5,295)"><title>CDN — cdn
+monitoring: Cloudflare
+owner: Platform Team
+tech: Cloudflare</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="158" height="56" rx="22"/><text class="as-name" x="79" y="25" text-anchor="middle">CDN</text><text class="as-meta" x="79" y="40" text-anchor="middle">cdn · Cloudflare</text></g><g class="as-node as-component" transform="translate(42,407)"><title>Waiting Room — gateway
+monitoring: Grafana
+owner: Platform Team
+tech: Queue-it style token gate</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="269" height="56" rx="3"/><text class="as-name" x="134.5" y="25" text-anchor="middle">Waiting Room</text><text class="as-meta" x="134.5" y="40" text-anchor="middle">gateway · Queue-it style token gate</text></g><g class="as-node as-component" transform="translate(275.5,295)"><title>Webhook Ingress — gateway
+monitoring: Grafana
+owner: Payments Team
+tech: API Gateway + signature check</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="296" height="56" rx="3"/><text class="as-name" x="148" y="25" text-anchor="middle">Webhook Ingress</text><text class="as-meta" x="148" y="40" text-anchor="middle">gateway · API Gateway + signature check</text></g><g class="as-node as-component" transform="translate(248.5,677)"><title>Ticket Shop — frontend
+monitoring: Grafana
+owner: Web Team
+tech: Next.js</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="152" height="56" rx="3"/><text class="as-name" x="76" y="25" text-anchor="middle">Ticket Shop</text><text class="as-meta" x="76" y="40" text-anchor="middle">frontend · Next.js</text></g><g class="as-node as-component" transform="translate(159.5,789)"><title>Inventory Service — service
+monitoring: Grafana
+owner: Sales Team
+tech: Go</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="141" height="56" rx="3"/><text class="as-name" x="70.5" y="25" text-anchor="middle">Inventory Service</text><text class="as-meta" x="70.5" y="40" text-anchor="middle">service · Go</text></g><g class="as-node as-database" transform="translate(157,901)"><title>Seat Reservations — cache
+monitoring: Grafana
+owner: Sales Team
+tech: Redis</title><path class="as-shape" style="fill:#171717;stroke:#e5e7eb" d="M0,8 a73,8 0 0,1 146,0 v54 a73,8 0 0,1 -146,0 z"/><path class="as-line" style="stroke:#e5e7eb" d="M0,8 a73,8 0 0,0 146,0"/><text class="as-name" x="73" y="33" text-anchor="middle">Seat Reservations</text><text class="as-meta" x="73" y="48" text-anchor="middle">cache · Redis</text></g><g class="as-node as-component" transform="translate(330.5,789)"><title>Order Service — service
+monitoring: Grafana
+owner: Sales Team
+tech: Go</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="120" height="56" rx="3"/><text class="as-name" x="60" y="25" text-anchor="middle">Order Service</text><text class="as-meta" x="60" y="40" text-anchor="middle">service · Go</text></g><g class="as-node as-database" transform="translate(324,901)"><title>Orders DB — database
+monitoring: Grafana
+owner: Sales Team
+tech: PostgreSQL</title><path class="as-shape" style="fill:#171717;stroke:#e5e7eb" d="M0,8 a86.5,8 0 0,1 173,0 v54 a86.5,8 0 0,1 -173,0 z"/><path class="as-line" style="stroke:#e5e7eb" d="M0,8 a86.5,8 0 0,0 173,0"/><text class="as-name" x="86.5" y="33" text-anchor="middle">Orders DB</text><text class="as-meta" x="86.5" y="48" text-anchor="middle">database · PostgreSQL</text></g><g class="as-node as-queue" transform="translate(265,1297)"><title>Payment Jobs — queue
+monitoring: Grafana
+owner: Payments Team
+tech: SQS</title><path class="as-shape" style="fill:#171717;stroke:#e5e7eb" d="M10,0 h124 a10,28 0 0,1 0,56 h-124 a10,28 0 0,1 0,-56 z"/><path class="as-line" style="stroke:#e5e7eb" d="M134,0 a10,28 0 0,0 0,56"/><text class="as-name" x="72" y="25" text-anchor="middle">Payment Jobs</text><text class="as-meta" x="72" y="40" text-anchor="middle">queue · SQS</text></g><g class="as-node as-component" transform="translate(336,1185)"><title>Payment Worker — worker
+monitoring: Grafana
+owner: Payments Team
+tech: Go</title><rect class="as-shape" style="fill:#171717;stroke:#e5e7eb" width="135" height="56" rx="3"/><text class="as-name" x="67.5" y="25" text-anchor="middle">Payment Worker</text><text class="as-meta" x="67.5" y="40" text-anchor="middle">worker · Go</text></g><g class="as-node as-rectangle" transform="translate(429,1297)"><title>Payment Provider — external_api</title><rect class="as-shape as-dashed" style="fill:#171717;stroke:#e5e7eb" width="143" height="56" rx="3"/><text class="as-name" x="71.5" y="25" text-anchor="middle">Payment Provider</text><text class="as-meta" x="71.5" y="40" text-anchor="middle">external_api</text></g></g><g class="as-edge-labels"><g class="as-edge-label"><rect x="126" y="168" width="47" height="16" rx="3"/><text x="149.5" y="180" text-anchor="middle">HTTPS</text></g><g class="as-edge-label"><rect x="127.5" y="371" width="47" height="16" rx="3"/><text x="151" y="383" text-anchor="middle">HTTPS</text></g><g class="as-edge-label"><rect x="126" y="550" width="47" height="16" rx="3"/><text x="149.5" y="562" text-anchor="middle">HTTPS</text></g><g class="as-edge-label"><rect x="157" y="753" width="71" height="16" rx="3"/><text x="192.5" y="765" text-anchor="middle">reserve seat</text></g><g class="as-edge-label"><rect x="146" y="865" width="82" height="16" rx="3"/><text x="187" y="877" text-anchor="middle">SET NX + TTL</text></g><g class="as-edge-label"><rect x="292.8" y="753" width="55" height="16" rx="3"/><text x="320.3" y="765" text-anchor="middle">checkout</text></g><g class="as-edge-label"><rect x="375.5" y="865" width="33" height="16" rx="3"/><text x="392" y="877" text-anchor="middle">SQL</text></g><g class="as-edge-label"><rect x="256" y="1058" width="53" height="16" rx="3"/><text x="282.5" y="1070" text-anchor="middle">enqueue</text></g><g class="as-edge-label"><rect x="324" y="1261" width="55" height="16" rx="3"/><text x="351.5" y="1273" text-anchor="middle">consume</text></g><g class="as-edge-label"><rect x="451.5" y="1261" width="47" height="16" rx="3"/><text x="475" y="1273" text-anchor="middle">HTTPS</text></g><g class="as-edge-label"><rect x="617" y="804" width="94" height="16" rx="3"/><text x="664" y="816" text-anchor="middle">webhook HTTPS</text></g><g class="as-edge-label"><rect x="416" y="550" width="85" height="16" rx="3"/><text x="458.5" y="562" text-anchor="middle">payment status</text></g></g><g class="as-overlay"></g></g></svg>

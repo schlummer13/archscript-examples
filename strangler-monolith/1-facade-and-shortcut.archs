@@ -1,0 +1,67 @@
+project Shop
+
+element user "Customers" as customers
+
+boundary Edge {
+  element gateway "Routing Facade" as facade {
+    tech "nginx"
+    owner "Platform Team"
+    monitoring "Grafana"
+    tags [critical, production]
+  }
+}
+
+domain Legacy {
+  element application "Shop Monolith" as monolith {
+    tech "PHP"
+    owner "Shop Team"
+    monitoring "Grafana"
+    description "cart, checkout, invoices"
+    tags [critical, production]
+  }
+  element database "Shop DB" as db {
+    tech "MySQL"
+    owner "Shop Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+}
+
+domain Catalog {
+  element service "Catalog Service" as catalog {
+    tech "Go"
+    owner "Catalog Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+  element search_index "Product Search" as search {
+    tech "OpenSearch"
+    owner "Catalog Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+}
+
+domain Shipping {
+  element service "Shipping Service" as shipping {
+    tech "Go"
+    owner "Fulfilment Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+  element database "Shipping DB" as shipping_db {
+    tech "PostgreSQL"
+    owner "Fulfilment Team"
+    monitoring "Grafana"
+    tags [production]
+  }
+}
+
+
+relation customers -> facade : HTTPS
+relation facade -> catalog : /products
+relation facade -> monolith : everything else
+relation catalog -> search : query
+relation monolith -> db : SQL
+relation shipping -> db : polls orders table
+relation shipping -> shipping_db : SQL

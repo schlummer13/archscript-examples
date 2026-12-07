@@ -1,0 +1,24 @@
+project TicketShop
+
+element user "Fans" as fans
+element frontend "Ticket Shop" as shop {
+  tech "Next.js"
+  owner "Web Team"
+  tags [production]
+}
+element service "Shop API" as api {
+  tech "Node.js"
+  owner "Web Team"
+  tags [critical, production]
+}
+element database "Shop DB" as db {
+  tech "PostgreSQL"
+  owner "Web Team"
+  tags [production]
+}
+element external_api "Payment Provider" as psp
+
+relation fans -> shop : HTTPS
+relation shop -> api : REST
+relation api -> db : SQL
+relation api -> psp : HTTPS
