@@ -78,6 +78,7 @@ relation waiting_room -> shop : HTTPS
 relation shop -> inventory : reserve seat
 relation inventory -> reservations : SET NX + TTL
 relation shop -> orders : checkout
+relation shop -> orders_db : SQL (show my orders, quick fix)
 relation orders -> orders_db : SQL
 relation orders -> payment_jobs : enqueue
 relation payment_worker -> payment_jobs : consume
