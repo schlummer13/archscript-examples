@@ -19,7 +19,7 @@ Fans, shop, API, database, payment provider. Fine on a normal day; at 10:00 ever
 
 ### Version 2: ready for the pre-sale
 
-A CDN for everything static, a waiting room that admits fans at the rate the backend can handle, seat reservations in Redis that expire on their own, payments as a job, and webhooks through their own ingress. The review reports zero findings.
+A CDN for everything static, a waiting room that admits fans at the rate the backend can handle, seat reservations in Redis that expire on their own, payments as a job, and webhooks through their own ingress. The review score is 98.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="2-pre-sale-ready.archs-dark.svg">
